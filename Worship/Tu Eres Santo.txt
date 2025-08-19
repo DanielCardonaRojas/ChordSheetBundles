@@ -1,0 +1,35 @@
+---
+title: Tu Eres Santo
+author: Micheal W Smith
+bpm: 80
+time_signature: 4:4
+key: G
+---
+      
+= Intro
+
+(G    %    C    D)x2
+
+= Estrofa
+
+G    %    C    %
+
+Am    %    D_G    D_G
+
+= Coro
+
+(C    D    Em    G)x3
+
+C    D    Em    A
+
+C    D
+
+G    Em
+
+= Outro
+
+(Em    D/F#    C    G_C)x2
+
+G_C    G_C    ...    ...
+
+D_G

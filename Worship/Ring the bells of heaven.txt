@@ -1,0 +1,35 @@
+---
+title: Ring the bells of heaven
+author: WO Cushing 
+bpm: 80
+time_signature: 4:4
+key: G
+---
+      
+= Verso
+
+(G    C    D_C/E_D/F#    G)x2
+
+= Coro
+
+G_D/F#    Em_B    C_A/C#    D
+
+G    C    D_C/E_D/F#    G
+
+= Modula A
+
+= Solo guitarra
+
+A    D    E_D/F#_E/G#    A
+
+A_A7    D_D7    E_D/F#_E/G#    A
+
+= Verso
+
+(A    D    E_D/F#_E/G#    A)x2
+
+= Coro
+
+A_E/G#    F#m_C#    D_B    E
+
+A    D    E_D/F#_E/G#    A

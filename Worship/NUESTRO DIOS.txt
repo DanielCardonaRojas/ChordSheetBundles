@@ -1,0 +1,19 @@
+---
+title: NUESTRO DIOS
+author: SOVERING GRACE
+key: Bb
+---
+      
+= INTRO
+
+(Bb_Bb    Eb_Eb)x2
+
+= Coro
+
+Bb    %    Eb    %
+
+F    Eb
+
+= Puente
+
+(Cm    Bb/D    Eb    Gm_F)x2

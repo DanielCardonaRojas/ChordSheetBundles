@@ -1,0 +1,43 @@
+---
+title: No hay argumento
+author: Jesus Adrian Romero
+key: Bm
+---
+      
+= Intro
+
+Bm7    G    Bm7    G
+
+= Estrofa
+
+Bm7    F#m    Bm7    F#m
+
+Em    A7    G    F#7
+
+= Coro
+
+Bm7_G    D_A    Bm7_G    D_A
+
+Em_G    A    Em_G    A
+
+= Estrofa
+
+Bm7    F#m    Bm7    F#m
+
+Em    A7    G    F#7
+
+= Coro
+
+Bm7_G    D_A    Bm7_G    D_A
+
+Em_G    A    Em_G    A
+
+= Inter
+
+(Bm7    G    D    A)x2
+
+= Coro modulado
+
+C#m7_A    E_B    C#m7_A    E_B
+
+F#m_A    B    F#m_A    B

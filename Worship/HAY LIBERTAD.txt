@@ -1,0 +1,26 @@
+---
+title: HAY LIBERTAD
+author: IBI
+bpm: 80
+time_signature: 4:4
+---
+      
+= INTRO
+
+(D    G    Bm    A)x2
+
+= ESTROFA
+
+(G    D    Bm    A)x2
+
+G    D    A    A
+
+= CORO
+
+(D    G    Bm    A)x2
+
+= PUENTE
+
+(D    %    A    %    Bm    G    D    A)x2
+
+D

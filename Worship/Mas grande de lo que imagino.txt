@@ -1,0 +1,37 @@
+---
+title: Mas grande de lo que imagino
+author: La IBI
+bpm: 85
+time_signature: 4:4
+key: A
+---
+      
+= Intro
+
+D    %    A    %
+
+F#m    E    D    %
+
+= Estrofa
+
+(A    %    E    %    F#m    %    D    %)x2
+
+Bm    %    E    %
+
+= Coro
+
+(D    %    A    %)x2
+
+F#m    %    D    %
+
+= Interludio
+
+(D    %    A    %)x4
+
+= Coro
+
+(D    %    A    %)x4
+
+F#m    E    D    %
+
+F#m    E    Bm    %

@@ -1,0 +1,22 @@
+---
+title: all my ways are known to you
+author: city alight
+time_signature: 4:4
+key: Bb
+---
+      
+= intro
+
+Bb    %    %    %
+
+= verso
+
+Bb    Eb_Bb    Bb    Gm_F
+
+Bb    Eb_Bb    Eb_Bb    F
+
+= Coro
+
+Eb_Bb    F_Bb    Eb_Bb    F
+
+Eb_Bb    F_Gm    Eb_Bb    F

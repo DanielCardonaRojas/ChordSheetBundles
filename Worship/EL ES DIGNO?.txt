@@ -1,0 +1,61 @@
+---
+title: EL ES DIGNO?
+author: Shane & Shane
+bpm: 95
+time_signature: 4:4
+key: D
+---
+      
+= Intro
+
+D
+
+= Verso 1
+
+(D    %    Bm    %    G    %    D    F#m    G    D    D)x2
+
+= Pre Coro 1
+
+(G    A    Bm_A    G)x2
+
+= Coro 1
+
+Bm_A    D/F#_G    Bm_A    D/F#
+
+G    Bm_A    G
+
+D    Bm_G
+
+= Verso 2
+
+D    %    Bm    %
+
+G    %    D    F#m
+
+G    D
+
+= Pre Coro 2
+
+(G    A    Bm_A    G)x2
+
+G/B    A/C#    D_D/F#    G
+
+= Coro 2
+
+Bm_A    D/F#_G    Bm_A    D/F#
+
+G    Bm_A    D/F#_G    Bm_A
+
+G    %
+
+= Puente
+
+D    A    Bm    G
+
+= Coro 3
+
+D_A/C#    D/F#_G    Bm_A    D
+
+G    B_A    G    %
+
+D

@@ -1,0 +1,61 @@
+---
+title: A Dios sea la Gloria
+author: Israel Houghton
+bpm: 100
+time_signature: 4:4
+key: E
+---
+      
+= Intro
+
+E    Emaj7    E7    A
+
+F#m7    B    A    Am7
+
+= Estrofa
+
+G#m7    C#m7    F#m7    B_A
+
+G#m7    C#m7    F#m7_E/G#    A
+
+= Coro
+
+E    C#m    F#m    B_A
+
+G#m    C#m    F#m    B
+
+A    %    F#m7    B_A
+
+= Puente
+
+G#7    %    C#m    %
+
+F#m7    %    A    B
+
+B
+
+= Coro2
+
+E    C#m    F#m    B_B/A
+
+G#m    C#m    F#m    B_E/G#
+
+A    A_G#m    F#m7    Am_B
+
+E/G#    C#m    F#m    B
+
+= Puente2
+
+A    B/A    C/A    D/A
+
+= CuanGrande
+
+E    %    C#m    %
+
+F#m    B    E    F#m_E/G#
+
+A    %    E/D    A/C#
+
+Am/C
+
+E    F#    A    D

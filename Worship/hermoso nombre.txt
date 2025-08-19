@@ -1,0 +1,14 @@
+---
+title: hermoso nombre
+author: hillsong 
+---
+      
+= Estrofa
+
+D    D    G_Bm    A
+
+Bm_A_D    G_Bm    A
+
+= Coro
+
+D    A    Bm_A    G

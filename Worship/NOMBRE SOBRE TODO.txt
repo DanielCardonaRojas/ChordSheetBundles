@@ -1,0 +1,34 @@
+---
+title: NOMBRE SOBRE TODO
+author: IBI
+---
+      
+= INTRO
+
+(D    Em/D    D    Em/D)x2
+
+= ESTROFA
+
+(D    %    A_Bm    G)x2
+
+Bm_G    D/F#_A/C#    Bm_G    D_Asus4
+
+A
+
+= CORO
+
+(D_G    Bm_A)x2
+
+(D/F#_G    Bm_A)x2
+
+G_D/F#    Bm_A
+
+G_D    Bm_A
+
+= INTERLUDIO GUITARRA
+
+(G_D    Bm_A)x2
+
+= FINAL
+
+G    %    %    %

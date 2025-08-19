@@ -1,0 +1,76 @@
+---
+title: Christ Our Hope in Life and Death (Bass)
+author: Keith & Kristyn Getty, Matt Papa
+time_signature: 3:4
+key: F
+---
+      
+= Intro
+
+F    F_F_Bb_C_F    F
+
+F
+
+= Verse 1
+
+F    ...    ...    ...
+
+...    ...    ...    r4_r4_F_G
+
+A_G_A_C    Dm    G_A    Bb
+
+C    D_Bb    C_C    F
+
+F_F_E
+
+= Chorus
+
+Dm_C_Bb    F    E
+
+D_A
+
+Bb    A_Bb    A_C    Bb_Bb
+
+Dm_C
+
+= Intro
+
+= Verse 2
+
+F    F    F_Dm    C_C_D
+
+F_E    D_Bb    C_F_G_C    F_F_G
+
+A_C    D    G_A    Bb
+
+C_C    D_Bb    C_F_G_C    F_E
+
+= Chorus
+
+Dm_C_Bb    F    E
+
+D_A
+
+Bb    A_Bb    A_C    Bb_Bb
+
+Dm_C
+
+= Verse 3
+
+F    ...    ...    ...
+
+...    ...    ...    r4_F_G_C_Bb
+
+A_D    G_A    Bb_D_F
+
+C_C#_D    Bb_C
+
+= Cut Corus
+
+= Last chorus
+
+F    F_G_A    C_D_E
+
+= End
+
+D

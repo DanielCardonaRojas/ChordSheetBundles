@@ -1,0 +1,26 @@
+---
+title: Solo un Santo Dios
+author: City Alight
+time_signature: 6:8
+key: D
+---
+      
+= Intro
+
+(Bm_D    G_D    D    %)x2
+
+= Estrofa
+
+Bm_D    G_D    D    %
+
+Bm_D    G_D    D    %
+
+G    A    D    %
+
+= Coro
+
+Bm    G    D    A
+
+Bm    G    D_A    Bm
+
+G    A

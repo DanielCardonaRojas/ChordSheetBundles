@@ -1,0 +1,30 @@
+---
+title: Dios muestra su amor
+author: Jonathan y Sara Jerez
+bpm: 81
+time_signature: 4:4
+---
+      
+= Intro
+
+(Em_C    G_D/F#)x2
+
+= Estrofa
+
+(Em_C    G_D/F#)x3    C    %
+
+= Coro
+
+G    %    C    %
+
+Em    %    D    %
+
+G    %    C    %
+
+Em    %    C    %
+
+= Inter
+
+(G    %    C    %)x2
+
+= Puente

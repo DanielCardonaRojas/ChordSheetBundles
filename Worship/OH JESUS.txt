@@ -1,0 +1,33 @@
+---
+title: OH JESUS
+author: Marcos Witt
+key: Cm
+---
+      
+= INTRO_Bass_C
+
+(Cm_Bb_Cm_Ab    Bb/C    Cm_Bb_Cm_Ab    Bb/C)x4
+
+= ESTROFA
+
+Cm_Bb    Bbsus4_Bb    Cm    Ab_Gm7
+
+Cm_Bb    Eb/Bb_Bb    Cm_Ab    Eb_Bb/D
+
+= CORO
+
+(Cm_Bb_Cm_Gm7    Gm7    Cm_Bb_Cm_Ab    Eb_Bb/D)x3
+
+Cm_Bb_Cm_Gm7    Gm7    Ab_Gm_Fm    Bbsus4_B7
+
+= VA_INTRO_2_VECES_ESTROFA_CORO
+
+= SOLO_GUITAR
+
+Dm7_Bb9    C    Dm7_Bb9    Am7
+
+Dm7_Bb9    C    Dm7_Bb9    Am7_Abmaj7
+
+Gm7_Gbmaj7    Ab_Bbsus2    %    %
+
+= CORO_BASS_DRUMS_REPITE_CORO_FIN

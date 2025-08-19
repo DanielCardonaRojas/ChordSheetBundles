@@ -1,0 +1,22 @@
+---
+title: Cantare de tu Amor
+author: Danilo Montero
+time_signature: 4:4
+key: C
+---
+      
+= INTRO
+
+C_Csus4
+
+= ESTROFA
+
+(Fsus2    C/E    Fsus2    C/E    Fsus2_G    Am    Fm6    Gsus2)x2
+
+Fsus2    Gsus4_G
+
+= CORO
+
+(C    G/B    Am7_Am7/G    Fsus2)x2
+
+Dm7    G_Em7    Fsus2    Gsus4_G

@@ -1,0 +1,69 @@
+---
+title: Nuestra esperanza en vida y muerte
+author: Matt papa
+key: F
+---
+      
+= intro
+
+F    Bb    Dm    Gm
+
+= ESTROFA1
+
+F    %    F_Dm    C
+
+F_C    Dm_Gm    F/C_C    F
+
+Am    Dm    Gm_F/A    Bb
+
+F/C_C    Dm_Gm    F/C_C    F
+
+%
+
+= CORO
+
+Dm_C_Bb    F    C/E    Dm_F/A
+
+Bb    F/A_Bb    F/A_C    Bb
+
+Dm_C
+
+= INTERLUDIO1
+
+F    Bb    Dm    Gm
+
+= ESTROFA2
+
+F    F_Bb    F_Dm    C
+
+F_C    Dm_Gm    F/C_C    F
+
+Am    Dm    Gm_F/A    Bb
+
+F/C_C    Dm_Bb    F/C_C    F
+
+= CORO2
+
+= INTERLUDIO2
+
+F    Bb    Dm    Bb
+
+F/A    Bb    Dm    Gm
+
+= ESTROFA3
+
+F    F_Bb/F    F_Dm    C
+
+F_C    Dm_Bb    F/C_C    F
+
+Am    Dm    Gm_F/A    Bb
+
+F/C_A7    Dm_Gm    F/C_C    F
+
+= FINAL
+
+F    Bb    Dm    Bb
+
+F/C    Bb/D    Dm    Gm
+
+F

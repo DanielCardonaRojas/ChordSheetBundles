@@ -1,0 +1,34 @@
+---
+title: Bendito Jesus
+author: Danilo Montero
+bpm: 73
+time_signature: 4:4
+---
+      
+= Intro
+
+B    %    F#/A#    %
+
+G#m    F#    E    E_F#
+
+= Estrofa
+
+B    %    F#    %
+
+G#m    %    F#    E
+
+B    F#
+
+= Coro 1
+
+B    %    F#/A#    F#/A#_D7
+
+G#m    F#    E    %
+
+= Interludio 2
+
+(G#m    F#/A#    C#m    E_F#)x2
+
+E    %    %    %
+
+= Coro

@@ -1,0 +1,21 @@
+---
+title: Por Amor
+author: Redil del Sur
+key: A
+---
+      
+= Estrofa
+
+(A    C#m/G#    F#m    D)x2
+
+Bm    D    A    E
+
+= Coro
+
+A    E/G#    F#m    D
+
+A    E/G#    Bm    D
+
+= Post coro
+
+D    %    A    %

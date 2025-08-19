@@ -1,0 +1,37 @@
+---
+title: VEN CONTEMPLA EL GRAN MISTERIO
+author: GETTY
+time_signature: 3:4
+---
+      
+= INTRO
+
+(C_G/B    F    Am    G)x2
+
+= I
+
+C    F    C    G
+
+Am    F    F_G    C
+
+F    C/E    Am    F
+
+C    F    F_G
+
+= III
+
+Am    F    C    G
+
+Am    F    F_G    C
+
+F    C/E    Am    F
+
+C    F    F_G
+
+= IV
+
+C    F/C    C    G/C
+
+C    F/C    F/C    C
+
+(F    C/E    Am_G    F    C    F    F_G    C)x2    X

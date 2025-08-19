@@ -1,0 +1,32 @@
+---
+title: Sobre todo es rey
+author: Sovereign Grace
+time_signature: 4:4
+key: G
+---
+      
+= Intro
+
+G    %    Csus2    %
+
+Em    %    Csus2
+
+= Verso
+
+(G    %    Csus2    %    Em    %    Csus2    %)x2
+
+= Coro
+
+G    %    D    %
+
+Am    G/B    Csus2    %
+
+= Puente
+
+C    %    D    %
+
+C/E    %    D/F#    %
+
+Am    %    G/B    %
+
+(C    C_Em    D    Em_D)x2

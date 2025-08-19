@@ -1,0 +1,20 @@
+---
+title: Go down moses
+author: Spirituals
+bpm: 72
+time_signature: 3:4
+---
+      
+= A
+
+Am    Dm    Am_E    Am
+
+F7    Am    Am/E_E    Am
+
+= B
+
+Am_E    Am_F7    Am/E_E
+
+= Coda
+
+Am_G_F_Am    E_D_C

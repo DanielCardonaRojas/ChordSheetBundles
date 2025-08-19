@@ -1,0 +1,31 @@
+---
+title: Cristo Sobre Todo
+author: Rodney Obregon
+key: Eb
+---
+      
+= Intro
+
+Eb    %    %    %
+
+= Estrofa
+
+Eb_Ebsus4    Eb_Eb/G    Ab_Bb    Eb_Eb/G
+
+Ab_Bb    Cm7_A    Eb_Bb    Ab
+
+= Coro
+
+Ab_Eb    Ab_Eb    Ab_Bb    Eb/G
+
+Ab_Eb/G    Fm    Eb/G_Ab_Bb    Eb
+
+Ab_Eb    Ab_Eb    Ab_Bb    Cm
+
+Ab_Eb/G    Fm    Eb/G_Ab_Bb    Eb
+
+= Interludio
+
+B_F#    B_F#    B_C#    Eb
+
+Ab_Eb/G    Fm    Eb/G_Ab_Bb    Eb

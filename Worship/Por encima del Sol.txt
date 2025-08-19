@@ -1,0 +1,47 @@
+---
+title: Por encima del Sol
+author: Jonathan y Sara Jerez
+key: G
+---
+      
+= Intro
+
+= I
+
+G    %    D    %
+
+C    C_Em    G    %
+
+G    %    D    %
+
+C    %    G    %
+
+= Coro
+
+(C    G    D    %)x2
+
+C    G    D    Em
+
+C    G    D    %
+
+= II
+
+G    %    D    %
+
+C    Em_C    G    %
+
+G    %    D    %
+
+C    %    G    %
+
+= Inter
+
+C    G    Em    D
+
+C    G    D    %
+
+= Puente
+
+(C    G    D    Em    C    G    D    %)x2
+
+C    G    Em    D

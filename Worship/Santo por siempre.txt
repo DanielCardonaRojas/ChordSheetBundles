@@ -1,0 +1,23 @@
+---
+title: Santo por siempre
+author: Chris Tomlin
+key: D
+---
+      
+= Intro
+
+(G    A    F#m    Bm)x2
+
+= Estrofa
+
+D    G_D    Bm_A    G
+
+= Pre coro
+
+(G    A    Bm_A    G)x2
+
+= Coro
+
+G    A    F#m    Bm
+
+Em    A    D_A/C#    Bm

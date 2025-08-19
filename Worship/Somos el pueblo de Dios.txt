@@ -1,0 +1,20 @@
+---
+title: Somos el pueblo de Dios
+author: Danilo Montero 
+bpm: 70
+key: G
+---
+      
+= Estrofa
+
+G    %    Em    %
+
+C    Am    D    %
+
+G_C    G
+
+= Coro
+
+C_F    C    G    Em
+
+D    %    G_D    G

@@ -1,0 +1,28 @@
+---
+title: Gracia Sublime
+author: Evan Craft
+---
+      
+= Intro
+
+(Bb    %    Eb    %)x2
+
+= Estrofa
+
+(Bb    %    Eb    %    Gm    F    Eb    %)x2
+
+= Coro
+
+Bb    %    Eb    %
+
+Gm    %    F    %
+
+Bb    %    Eb    %
+
+Gm    F
+
+= Puente
+
+Bb    %    Eb    %
+
+Gm    %    Eb    %

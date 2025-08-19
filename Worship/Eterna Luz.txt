@@ -1,0 +1,27 @@
+---
+title: Eterna Luz
+author: Hillsong
+bpm: 95
+time_signature: 4:4
+key: C
+---
+      
+= Intro
+
+C    %    %    %
+
+= Verso
+
+(C    C_C/E    F    F_G    Am    F_Dm    C    %)x2
+
+= Coro
+
+F    C    G    Dm
+
+F    Am    G    %
+
+= Puente
+
+F    %    Am    G
+
+F    Am_G    C    %

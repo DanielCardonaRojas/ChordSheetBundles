@@ -1,0 +1,32 @@
+---
+title: Dios poderoso
+author: La IBI
+bpm: 80
+time_signature: 4:4
+---
+      
+= Intro
+
+(Gm    Bb    Dm    F)x4
+
+= Estrofa
+
+(Gm    %    Bb    %)x2
+
+(F    %    Cm    %)x2
+
+= Coro
+
+(Eb    Bb    F    Gm    Eb    Bb    Dm    F)x2
+
+= Interludio
+
+(Eb    Gm    Bb    Dm)x2
+
+= Puente
+
+(Eb    Gm    F    Bb    Eb    Gm    F    %)x2
+
+= Coro
+
+= Intro

@@ -1,0 +1,40 @@
+---
+title: El Milagro
+author: Marcos Vidal
+---
+      
+= Intro
+
+F    G/F    F    G/F
+
+F    %    G    %
+
+= Verso
+
+Am    Em    F    %
+
+Am    Em    F    Asus4_A7
+
+Dm    Em    Am_E/G#    C/G
+
+F    E7
+
+F    G    F    G
+
+= Coro
+
+A    E    D    %
+
+A    E    D    D_C#7
+
+F#m    C#/F    A    B
+
+Bm_A/C#    D_B/D#    E    %
+
+A    E    D    %
+
+A    E    D    D_C#7
+
+F#m    C#/F    A    B
+
+Bm_A/C#    D_E    A    %

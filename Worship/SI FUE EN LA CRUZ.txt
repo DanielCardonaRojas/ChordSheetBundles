@@ -1,0 +1,30 @@
+---
+title: SI FUE EN LA CRUZ
+author: Dani lo montero
+time_signature: 4:4
+key: C
+---
+      
+= intro
+
+(C    Am    F    F)x2
+
+= ESTROFA
+
+C    G    Am    Am
+
+F    F    Em    Am
+
+Dm    G
+
+= CORO
+
+C    Am    F    F
+
+G
+
+= SOLO GUITARRA
+
+Am    F    F    G
+
+Am    F    Gsus4    G

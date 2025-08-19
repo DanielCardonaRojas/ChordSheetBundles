@@ -1,0 +1,34 @@
+---
+title: De nada me vale
+author: Santiago Benavides
+---
+      
+= Intro
+
+Bm    %    F#m    %
+
+Gmaj7    %    F#m    %
+
+= Estrofa
+
+Bm    A    D/F#    G
+
+Bm    A    Em    %
+
+= Puente
+
+(Bm    Asus2    Em    F#7)x2
+
+= Estrofa 2
+
+= Coro
+
+(G    A    Bm    %)x2
+
+G    A    Bm_A    G
+
+(D    A/C#    Bm    G)x2
+
+= Solo
+
+(Bm    Asus2    Em    F#7)x2

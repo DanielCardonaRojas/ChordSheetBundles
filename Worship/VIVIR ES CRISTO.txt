@@ -1,0 +1,64 @@
+---
+title: VIVIR ES CRISTO
+author: Jonathan & Sarah Jerez
+---
+      
+= INTRO
+
+(Em    C    G    D)x2
+
+= ESTROFA
+
+(Em    C    G    D)x2
+
+C
+
+= CORO
+
+G    %    D    %
+
+Em    %    C    %
+
+C    D    G_D/F#    Em
+
+C    D    C_D/F#
+
+= Intro
+
+(Em    C    G    D)x2
+
+= ESTROFA
+
+(Em    C    G    D)x2
+
+C    %
+
+D    C    D    C    %
+
+= CORO
+
+G    G    D    %
+
+Em    Em    C    %
+
+C    D    G_D/F#    Em
+
+C    D    C_D/F#
+
+G    %
+
+= PUENTE
+
+Am    Am_G/B    C    %
+
+Am    G/B    C    D
+
+= VIVIR ES CRISTO
+
+(D    C    D    C)x2
+
+= vuelve al coro
+
+= final
+
+C    D    C/E    D/F#    G

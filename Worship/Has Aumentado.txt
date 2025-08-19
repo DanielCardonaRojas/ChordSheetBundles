@@ -1,0 +1,29 @@
+---
+title: Has Aumentado
+author: Danilo Montero
+bpm: 92
+time_signature: 4:4
+key: Em
+---
+      
+= INTRO
+
+(Em7_G    Asus4_Bsus4)x4
+
+= VERSE
+
+(Em7_G    F#m7_Bsus4    Em7_G    Asus4_A_Bsus4    Em7_G    F#m7_Bsus4    Cmaj9    Bsus4_B+)x2
+
+= CORO
+
+(Em_G    A_C_D    Em_G    A_C_B+    Em_G    A_C_D    A9/B    G/D_B7/D#)x2
+
+= INTRO_2_VECES
+
+= VERSE
+
+= CORO_3_VECES
+
+= CORO_BASS_DRUMS_1_VEZ
+
+= CORO_2_VECES_Y_FIN

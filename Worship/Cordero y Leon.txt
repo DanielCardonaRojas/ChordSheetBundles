@@ -1,0 +1,24 @@
+---
+title: Cordero y Leon
+author: Leeland
+---
+      
+= Intro
+
+A    %    D    %
+
+= Estrofa
+
+A    A_Bm    D    %
+
+F#m    F#m_E    D    E
+
+= Coro
+
+A    A_E    F#m    F#m_E
+
+D    E    D    E
+
+= Puente
+
+(Bm    A/C#    D    E)x4

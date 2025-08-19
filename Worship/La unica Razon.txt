@@ -1,0 +1,17 @@
+---
+title: La unica Razon
+author: Danilo Montero
+key: D
+---
+      
+= INTRO
+
+Bm    %    %    %
+
+= ESTROFA
+
+(Bm    G    D    A)x4
+
+= CORO_REPITE_FOREVER
+
+(Bm    G    D    A)x2

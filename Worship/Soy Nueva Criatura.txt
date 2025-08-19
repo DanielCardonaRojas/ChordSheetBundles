@@ -1,0 +1,36 @@
+---
+title: Soy Nueva Criatura
+author: Jesus Adrian Romero
+bpm: 108
+time_signature: 4:4
+---
+      
+= INTRO_Bass
+
+(G#m7_C#    G#m7    G#m7_C#    G#m7)x2
+
+= INTRO_BAND
+
+(G#m7_C#    G#m7    G#m7_C#    G#m7)x2
+
+= ESTROFA
+
+(G#m7_C#    G#m7    G#m7_C#    G#m7    C#m7    C#m7_B/C#_C#m7    D#sus4    D#+)x2
+
+= CORO
+
+(G#m7_C#    G#m7    Emaj7_F#/G#    Emaj7    C#m7_G#m7    C#m7    D#sus4    D#+)x2
+
+= VA_ESTROFA_CORO_INTERMEDIO
+
+= INTERMEDIO
+
+= BASS
+
+(G#m7_C#    G#m7    G#m7_C#    G#m7)x2
+
+= PUENTE_x3_4_vez_solo_voz
+
+(G#m7_C#    G#m7    G#m7_C#    G#m7)x4
+
+= CORO_FIN

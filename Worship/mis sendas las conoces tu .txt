@@ -1,0 +1,31 @@
+---
+title: mis sendas las conoces tu 
+author: city alight
+key: Bb
+---
+      
+= intro
+
+(Bb    Eb/Bb    Bb    Eb/Bb)x2
+
+= verso
+
+Bb    Eb_Bb    Bb    Gm    F
+
+Bb    Eb_Bb    Eb_Bb    F_Bb
+
+= Coro
+
+Eb_B    F_Bb    Eb_Bb    F
+
+Eb_Bb    F_Gm_F    Eb_Bb    F
+
+= post Coro
+
+(Bb    %    %    %)x2
+
+Bb    Eb_Bb    Bb    F_Bb
+
+= final
+
+Gm_F    Eb_Bb    F_Bb

@@ -1,0 +1,36 @@
+---
+title: Haznos Uno
+author: PSG
+time_signature: 4:4
+key: E
+---
+      
+= Intro
+
+(C#m    A    E    G#m)x2
+
+= I
+
+(C#m    A    E    G#m)x3
+
+C#m    F#m    A    %
+
+= Coro
+
+(B    B_E/G#_E    A    E)x2
+
+E_B/D#
+
+C#m    G#m    A    F#m
+
+= Post Coro
+
+(B    B_E/G#    A    A_C#m)x2
+
+= Coro
+
+(B    B_E/G#_E    A    E)x2
+
+E_B/D#
+
+C#m    G#m    A    F#m

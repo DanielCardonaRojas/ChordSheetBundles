@@ -1,0 +1,24 @@
+---
+title: Santo Santo Santo
+author: Shane & Shane
+time_signature: 4:4
+key: C
+---
+      
+= Estrofa
+
+C    %    F    C
+
+G    Am_G    Dsus4    G
+
+C    %    F    C
+
+Am_G    F_C    F_G
+
+= Coro
+
+C    %    C    %
+
+Am    %    Dm    G
+
+Dm    G    Dm    G

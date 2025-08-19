@@ -1,0 +1,73 @@
+---
+title: EN TI ESPERARE
+author: SHANE AND SHANE
+time_signature: 3:4
+---
+      
+= INTRO
+
+(Am7_G/B    C_C/E    F    %)x2
+
+= ESTROFA
+
+Am7_G/B    C    C_C/E    F
+
+Am7_G_C/E    F    C/G_G
+
+= INTERLUDIO
+
+Am_G/B    C_C/E    F    %
+
+= ESTROFA 2
+
+Am7_G    C    C_C/E    F
+
+Am7_G_C/E    F    C/G_G    Csus4
+
+C
+
+= CORO
+
+C/E    F    G    Am7
+
+C/E    F    G
+
+= INTERLUDIO 2
+
+Am_G/B    C_C/E    F    %
+
+= ESTROFA 3
+
+Am7_G    C    C_C/E    F
+
+Am7_G_C/E    F    C/G_G    Csus4
+
+C
+
+= CORO
+
+C/E    F    G    Am7
+
+C/E    F    G
+
+= INTERLUDIO
+
+(Am_G/B    C_C/E    F    %)x2
+
+= ESTROFA 4
+
+Am7_G    C    C_C/E    F
+
+(Am7_G_C/E    F    C/G_G    C)x2
+
+Csus4
+
+= CORO
+
+C/E    F    G    Am7
+
+C/E    F    G
+
+= FINAL
+
+(Am_G/B    C_C/E    F    %)x4

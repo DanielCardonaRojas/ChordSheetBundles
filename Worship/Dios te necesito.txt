@@ -1,0 +1,22 @@
+---
+title: Dios te necesito
+author: Matt Maher
+---
+      
+= estrofa
+
+G_G_C    G    Em_Em_D    C
+
+G_G_C    G    Dsus4    C
+
+= Coro
+
+G_C    G_D    Em_C    G_D
+
+G_C    G_C    G_D    G
+
+= puente
+
+C_G/B_D_Em
+
+C_C_D_C

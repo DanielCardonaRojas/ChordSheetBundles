@@ -1,0 +1,29 @@
+---
+title: Un siervo para tu gloria
+author: La IBI
+bpm: 73
+---
+      
+= Estrofa
+
+(B    %    %    %    G#m    E    B    %)x2
+
+= Pre coro
+
+(F#    %    G#m    %    E    %    B    %)x2
+
+= Coro
+
+(B    %    F#    %    E    %    B    %)x2
+
+C#m    G#m
+
+= oh oh oh
+
+(B    %    E    %    F#    %    E    %)x2
+
+= Estrofa
+
+B    %    %    %
+
+G#m    E    B    %

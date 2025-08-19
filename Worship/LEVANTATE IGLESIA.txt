@@ -1,0 +1,38 @@
+---
+title: LEVANTATE IGLESIA
+author: GETTY
+---
+      
+(C    Cm7    F/A    Fm)x2
+
+= I
+
+(C    F/A_G/B    C/E_F_G    C)x2
+
+F    G    F/A    G/B
+
+C    F/C    C/E_F_G
+
+= PUENTE
+
+(G    %    F    C)x2
+
+X    X    X    C_C_G/B
+
+Am    G    F    C/E
+
+Dm    G    C    %
+
+= III
+
+(C    F/A_G/B    C/E_F_G    C)x2
+
+F    G    F/A    G/B
+
+C    Dm    C/E_F_G    C
+
+Csus4
+
+= FINAl igual a la intro mas variente bajo
+
+C    Cm7    F/D    Fm/Db

@@ -1,0 +1,32 @@
+---
+title: Clavado en la cruz
+author: City Alight
+time_signature: 3:4
+key: G
+---
+      
+= Intro
+
+G    %    %    %
+
+= Estrofa
+
+Em_D    C    G_D    C
+
+Em_D    G_C    G_D    G_C
+
+G_D    G    %
+
+= Coro
+
+G_D    Em_C    G_D    Em_C
+
+G_D    Em_C    G_D    G
+
+= Interludio
+
+G_D    Em_C    G_D    G
+
+= Puente
+
+(C    Em    G    D    C    Em_D/F#    G    D)x2

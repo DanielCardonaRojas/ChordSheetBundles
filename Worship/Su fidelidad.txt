@@ -1,0 +1,29 @@
+---
+title: Su fidelidad
+author: Rodney Obregon
+key: A
+---
+      
+= Intro
+
+A    A+    A6    A7
+
+D    F#    Bm7    D/A
+
+E    E/D    A/C#    Bm
+
+A/C#    Dm    A/E    E
+
+= Coro
+
+A    %    D    %
+
+A    A/C#    A/E    A7
+
+D    Dm
+
+A    %    D    Bm
+
+F#m    C#/F    A/E    B
+
+Bm_A/C#_D    Esus4    A    D/E

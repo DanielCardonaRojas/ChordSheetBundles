@@ -1,0 +1,22 @@
+---
+title: Vivo esta
+author: Getty
+---
+      
+= Estrofa
+
+Asus2    E_A    D    E
+
+D_A/C#    E_F#m    Bm_A/C#    E_A
+
+= Coro
+
+E    Esus4    D    Asus2
+
+E    F#m_D    Bm_A/C#    E_A
+
+= Vivo esta
+
+(A    D    F#m    E)x4
+
+A    D    Bm_A/C#    E_A

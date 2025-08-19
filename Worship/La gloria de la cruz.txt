@@ -1,0 +1,36 @@
+---
+title: La gloria de la cruz
+author: Sovereign Grace
+time_signature: 4:4
+key: E
+---
+      
+= Intro
+
+C#m    E    A    %
+
+= Estrofa
+
+C#m    E    A    B
+
+A    C#m    A_B    E
+
+F#m    E/G#    A    B
+
+C#m    E    A_B    E
+
+= Coro
+
+B    C#m    E    %
+
+B    F#m    A    %
+
+B    C#m    E    %
+
+A    F#m    A    C#m
+
+= Puente
+
+F#m    A    E    B
+
+F#m    A    E/B    B/Eb
